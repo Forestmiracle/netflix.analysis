@@ -5,5 +5,5 @@ zbsjmsms,
 c
 khlhloj[shhs
 s
-;gk,j.gb;kg'in;m
+;gk,j.gb;kg
 hgssjjaj
